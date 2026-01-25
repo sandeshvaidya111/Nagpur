@@ -551,8 +551,8 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 
 .bird {
   position: absolute;
-  width: 25px;
-  height: 20px;
+  width: 20px;
+  height: 15px;
   animation: birdFly linear infinite;
 }
 
@@ -594,7 +594,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 /* Bird body and wings */
 .bird-body {
   position: absolute;
-  width: 12px;
+  width: 7px;
   height: 8px;
   background: #333;
   border-radius: 50%;
@@ -604,7 +604,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 
 .bird-wing {
   position: absolute;
-  width: 20px;
+  width: 30px;
   height: 10px;
   background: #333;
   border-radius: 50%;
@@ -710,11 +710,11 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 .plane-tail {
   position: absolute;
   width: 30px;
-  height: 20px;
+  height: 350px;
   background: #aaa;
   right: -10px;
   top: 10px;
-  border-radius: 0 10px 10px 0;
+  border-radius: 0 -10px -30px 0;
 }
 
 /* Top wing */
@@ -723,7 +723,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   width: 80px;
   height: 20px;
   background: #999;
-  top: 30px;
+  top: 40px;
   left: 70px;
   transform: skewX(-20deg);
   border-radius: 5px;
@@ -735,8 +735,8 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   width: 40px;
   height: 12px;
   background: #999;
-  right: 10px;
-  top: 25px;
+  right: 70px;
+  top: 30px;
   transform: skewX(-20deg);
   border-radius: 4px;
 }
