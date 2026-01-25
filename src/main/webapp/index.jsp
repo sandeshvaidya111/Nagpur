@@ -539,43 +539,44 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   0% { transform: translateX(0); }
   100% { transform: translateX(-160vw); }
 }
+
 <!-- Birds -->
-<div class="bird bird-1">
-  <div class="bird-body"></div>
-  <div class="bird-wing bird-wing-left"></div>
-  <div class="bird-wing bird-wing-right"></div>
-  <div class="bird-tail"></div>
+<div class="birds-container">
+  <div class="bird bird-1">
+    <div class="bird-body"></div>
+    <div class="bird-wing bird-wing-left"></div>
+    <div class="bird-wing bird-wing-right"></div>
+    <div class="bird-tail"></div>
+  </div>
+
+  <div class="bird bird-2">
+    <div class="bird-body"></div>
+    <div class="bird-wing bird-wing-left"></div>
+    <div class="bird-wing bird-wing-right"></div>
+    <div class="bird-tail"></div>
+  </div>
+
+  <div class="bird bird-3">
+    <div class="bird-body"></div>
+    <div class="bird-wing bird-wing-left"></div>
+    <div class="bird-wing bird-wing-right"></div>
+    <div class="bird-tail"></div>
+  </div>
+
+  <div class="bird bird-4">
+    <div class="bird-body"></div>
+    <div class="bird-wing bird-wing-left"></div>
+    <div class="bird-wing bird-wing-right"></div>
+    <div class="bird-tail"></div>
+  </div>
+
+  <div class="bird bird-5">
+    <div class="bird-body"></div>
+    <div class="bird-wing bird-wing-left"></div>
+    <div class="bird-wing bird-wing-right"></div>
+    <div class="bird-tail"></div>
+  </div>
 </div>
-
-<div class="bird bird-2">
-  <div class="bird-body"></div>
-  <div class="bird-wing bird-wing-left"></div>
-  <div class="bird-wing bird-wing-right"></div>
-  <div class="bird-tail"></div>
-</div>
-
-<div class="bird bird-3">
-  <div class="bird-body"></div>
-  <div class="bird-wing bird-wing-left"></div>
-  <div class="bird-wing bird-wing-right"></div>
-  <div class="bird-tail"></div>
-</div>
-
-<div class="bird bird-4">
-  <div class="bird-body"></div>
-  <div class="bird-wing bird-wing-left"></div>
-  <div class="bird-wing bird-wing-right"></div>
-  <div class="bird-tail"></div>
-</div>
-
-<div class="bird bird-5">
-  <div class="bird-body"></div>
-  <div class="bird-wing bird-wing-left"></div>
-  <div class="bird-wing bird-wing-right"></div>
-  <div class="bird-tail"></div>
-</div>
-
-
 
 /* Bird flapping animations */
 @keyframes flapLeft {
@@ -742,14 +743,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
     <div class="cloud cloud-3"></div>
   </div>
   
-  <!-- Birds -->
- <div class="bird bird-1"></div>
-<div class="bird bird-2"></div>
-<div class="bird bird-3"></div>
-<div class="bird bird-4"></div>
-<div class="bird bird-5"></div>
-
-  <div class="dunes"></div>
+    <div class="dunes"></div>
 
   <!-- Palms -->
   <div class="palms">
