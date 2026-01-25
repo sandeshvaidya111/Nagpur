@@ -604,7 +604,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 
 .bird-wing {
   position: absolute;
-  width: 15px;
+  width: 10px;
   height: 3px;
   background: #333;
   border-radius: 50%;
