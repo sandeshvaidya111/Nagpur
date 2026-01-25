@@ -540,74 +540,71 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   100% { transform: translateX(-160vw); }
 }
 
-<!-- Birds -->
-<div class="birds-container">
-  <div class="bird bird-1">
-    <div class="bird-body"></div>
-    <div class="bird-wing bird-wing-left"></div>
-    <div class="bird-wing bird-wing-right"></div>
-    <div class="bird-tail"></div>
-  </div>
+.birds-container {
+  position:absolute;
+  top:120px;
+  left:-100px;
+  width:100%;
+  height:200px;
+  pointer-events:none;
+}
 
-  <div class="bird bird-2">
-    <div class="bird-body"></div>
-    <div class="bird-wing bird-wing-left"></div>
-    <div class="bird-wing bird-wing-right"></div>
-    <div class="bird-tail"></div>
-  </div>
+.bird {
+  position:absolute;
+  width:20px;
+  height:10px;
+  animation: birdFly 18s linear infinite;
+}
 
-  <div class="bird bird-3">
-    <div class="bird-body"></div>
-    <div class="bird-wing bird-wing-left"></div>
-    <div class="bird-wing bird-wing-right"></div>
-    <div class="bird-tail"></div>
-  </div>
+.bird-1 { top:30px; animation-delay:0s; }
+.bird-2 { top:70px; animation-delay:3s; }
+.bird-3 { top:110px; animation-delay:6s; }
+.bird-4 { top:50px; animation-delay:9s; }
+.bird-5 { top:90px; animation-delay:12s; }
 
-  <div class="bird bird-4">
-    <div class="bird-body"></div>
-    <div class="bird-wing bird-wing-left"></div>
-    <div class="bird-wing bird-wing-right"></div>
-    <div class="bird-tail"></div>
-  </div>
+.bird-body {
+  position:absolute;
+  width:6px;
+  height:6px;
+  background:black;
+  border-radius:50%;
+  left:7px;
+  top:2px;
+}
 
-  <div class="bird bird-5">
-    <div class="bird-body"></div>
-    <div class="bird-wing bird-wing-left"></div>
-    <div class="bird-wing bird-wing-right"></div>
-    <div class="bird-tail"></div>
-  </div>
-</div>
+.bird-wing {
+  position:absolute;
+  width:10px;
+  height:2px;
+  background:black;
+  top:4px;
+  transform-origin:right center;
+}
 
-/* Bird flapping animations */
+.bird-wing-left {
+  left:0;
+  animation: flapLeft 0.4s infinite alternate;
+}
+
+.bird-wing-right {
+  right:0;
+  transform-origin:left center;
+  animation: flapRight 0.4s infinite alternate;
+}
+
 @keyframes flapLeft {
-  0% { transform: rotate(0deg) scaleY(1); }
-  100% { transform: rotate(30deg) scaleY(0.8); }
+  from { transform: rotate(0deg); }
+  to { transform: rotate(30deg); }
 }
 
 @keyframes flapRight {
-  0% { transform: rotate(0deg) scaleY(1); }
-  100% { transform: rotate(-30deg) scaleY(0.8); }
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-30deg); }
 }
 
 @keyframes birdFly {
-  0% { 
-    transform: translateX(0) translateY(0) rotate(0deg);
-  }
-  20% {
-    transform: translateX(20vw) translateY(-15px) rotate(5deg);
-  }
-  40% {
-    transform: translateX(40vw) translateY(10px) rotate(0deg);
-  }
-  60% {
-    transform: translateX(60vw) translateY(-20px) rotate(-5deg);
-  }
-  80% {
-    transform: translateX(80vw) translateY(5px) rotate(0deg);
-  }
-  100% { 
-    transform: translateX(100vw) translateY(0) rotate(0deg);
-  }
+  from { transform: translateX(-100px); }
+  to   { transform: translateX(110vw); }
 }
 
 /* === ROCKET === */
@@ -722,7 +719,39 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   </div>
 
   <div class="sun"></div>
-  
+
+   <div class="birds-container">
+    <div class="bird bird-1">
+      <div class="bird-body"></div>
+      <div class="bird-wing bird-wing-left"></div>
+      <div class="bird-wing bird-wing-right"></div>
+    </div>
+
+    <div class="bird bird-2">
+      <div class="bird-body"></div>
+      <div class="bird-wing bird-wing-left"></div>
+      <div class="bird-wing bird-wing-right"></div>
+    </div>
+
+    <div class="bird bird-3">
+      <div class="bird-body"></div>
+      <div class="bird-wing bird-wing-left"></div>
+      <div class="bird-wing bird-wing-right"></div>
+    </div>
+
+    <div class="bird bird-4">
+      <div class="bird-body"></div>
+      <div class="bird-wing bird-wing-left"></div>
+      <div class="bird-wing bird-wing-right"></div>
+    </div>
+
+    <div class="bird bird-5">
+      <div class="bird-body"></div>
+      <div class="bird-wing bird-wing-left"></div>
+      <div class="bird-wing bird-wing-right"></div>
+    </div>
+  </div>
+
 <!-- ROCKET -->
 <div class="rocket-container">
   <div class="rocket">
