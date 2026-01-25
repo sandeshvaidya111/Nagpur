@@ -671,7 +671,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   position: absolute;
   top: 60px;
   width: 100%;
-  height: 120px;
+  height: 40px;
   z-index: 3;
   pointer-events: none;
 }
