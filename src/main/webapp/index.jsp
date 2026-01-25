@@ -715,10 +715,10 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 <div class="scene">
 
   <div class="text">
-    <h1 class="r1">Hi Sandesh</h1>
-    <h1 class="r2">Welcome to web, I'm Tomcat</h1>
-    <h1 class="r3">You have successfully deployed your application</h1>
-    <h1 class="r4">Congratulations</h1>
+    <h1 class="r1">Greetings, Sandesh</h1>
+    <h1 class="r2">Deployment complete</h1>
+    <h1 class="r3">Your Jenkins project is now live</h1>
+    <h1 class="r4">Welcome to the DevOps journey</h1>
   </div>
 
   <div class="sun"></div>
