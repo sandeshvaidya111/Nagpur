@@ -551,8 +551,8 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 
 .bird {
   position: absolute;
-  width: 20px;
-  height: 15px;
+  width: 10px;
+  height: 10px;
   animation: birdFly linear infinite;
 }
 
@@ -604,7 +604,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 
 .bird-wing {
   position: absolute;
-  width: 10px;
+  width: 15px;
   height: 3px;
   background: #333;
   border-radius: 50%;
