@@ -682,16 +682,16 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   top: 20px;
   width: 220px;
   height: 60px;
-  animation: planeFly 22s linear infinite;
+  animation: planeFly 20s linear infinite;
 }
 
 /* Body */
 .plane-body {
   position: absolute;
-  width: 200px;
-  height: 40px;
+  width: 220px;
+  height: 30px;
   background: linear-gradient(to bottom, #eee, #bbb);
-  border-radius: 20px 60px 60px 20px;
+  border-radius: 10px 60px 60px 20px;
   top: 10px;
   left: 10px;
 }
