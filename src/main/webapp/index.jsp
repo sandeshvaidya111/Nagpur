@@ -33,7 +33,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   background:radial-gradient(circle at 20% 80%, #e6b96d 40%, transparent 41%),
              radial-gradient(circle at 60% 80%, #e0ae5c 40%, transparent 41%),
              radial-gradient(circle at 90% 80%, #dba854 40%, transparent 41%);
-  animation: dunesMove 40s linear infinite;
+  animation: dunesMove 10s linear infinite;
   opacity:0.6;
 }
 @keyframes dunesMove {
@@ -48,11 +48,11 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   width:200%;
   height:100px;
   background: repeating-linear-gradient(
-    90deg,
+    85deg,
     #444 0 40px,
     #555 40px 80px
   );
-  animation: roadMove 2s linear infinite;
+  animation: roadMove 3s linear infinite;
 }
 @keyframes roadMove {
   from { transform: translateX(0); }
@@ -66,7 +66,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   width:200%;
   height:200px;
   pointer-events:none;
-  animation: palmsMove 60s linear infinite;
+  animation: palmsMove 50s linear infinite;
 }
 @keyframes palmsMove {
   from { transform: translateX(0); }
@@ -75,7 +75,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 .palm {
   position:absolute;
   bottom:0;
-  width:6px;
+  width:8px;
   height:60px;
   background:#5b3a1e;
 }
@@ -96,7 +96,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   bottom:90px;
   width:200%;
   height:80px;
-  animation: bushesMove 2s linear infinite;
+  animation: bushesMove 3s linear infinite;
 }
 @keyframes bushesMove {
   from { transform: translateX(0); }
@@ -154,7 +154,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   position: absolute;
   bottom: 0;
   left: 20px;
-  border-radius: 30px;
+  border-radius: 40px;
   border: 5px solid #111;
 }
 
@@ -179,7 +179,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   background: linear-gradient(to right, #556B2F, #6B8E23, #556B2F);
   bottom: 40px;
   left: 40px;
-  border-radius: 50px 50px 50px 40px;
+  border-radius: 70px 60px 50px 50px;
   border: 4px solid #2F4F2F;
 }
 
@@ -189,7 +189,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   width: 180px;
   height: 80px;
   background: linear-gradient(to right, #556B2F, #6B8E23);
-  border-radius: 30px;
+  border-radius: 30px 30px 50px 50px;
   bottom: 140px;
   left: 150px;
   border: 2px solid #2F4F2F;
@@ -253,8 +253,8 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 
 /* Tank wheels */
 .wheel {
-  width: 42px;
-  height: 42px;
+  width: 46px;
+  height: 46px;
   background: #222;
   border-radius: 50%;
   position: absolute;
@@ -551,7 +551,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 
 .bird {
   position: absolute;
-  width: 30px;
+  width: 25px;
   height: 20px;
   animation: birdFly linear infinite;
 }
@@ -598,13 +598,13 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   height: 8px;
   background: #333;
   border-radius: 50%;
-  left: 9px;
-  top: 6px;
+  left: 7px;
+  top: 5px;
 }
 
 .bird-wing {
   position: absolute;
-  width: 16px;
+  width: 20px;
   height: 10px;
   background: #333;
   border-radius: 50%;
