@@ -717,8 +717,8 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   <div class="text">
     <h1 class="r1">Greetings, Sandesh</h1>
     <h2 class="r2">Deployment complete</h2>
-    <h1 class="r3">Your Jenkins project is now live</h1>
-    <h1 class="r4">Welcome to the DevOps journey</h1>
+    <h3 class="r3">Your Jenkins project is now live</h3>
+    <h4 class="r4">Welcome to the DevOps journey</h4>
   </div>
 
   <div class="sun"></div>
