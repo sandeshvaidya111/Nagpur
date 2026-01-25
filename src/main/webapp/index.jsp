@@ -539,100 +539,43 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   0% { transform: translateX(0); }
   100% { transform: translateX(-160vw); }
 }
+<!-- Birds -->
+<div class="bird bird-1">
+  <div class="bird-body"></div>
+  <div class="bird-wing bird-wing-left"></div>
+  <div class="bird-wing bird-wing-right"></div>
+  <div class="bird-tail"></div>
+</div>
 
-/* BIRDS */
-.birds-container {
-  position: absolute;
-  top: 120px;
-  width: 100%;
-  height: 150px;
-  z-index: 2;
-}
+<div class="bird bird-2">
+  <div class="bird-body"></div>
+  <div class="bird-wing bird-wing-left"></div>
+  <div class="bird-wing bird-wing-right"></div>
+  <div class="bird-tail"></div>
+</div>
 
-.bird {
-  position: absolute;
-  width: 10px;
-  height: 10px;
-  animation: birdFly linear infinite;
-}
+<div class="bird bird-3">
+  <div class="bird-body"></div>
+  <div class="bird-wing bird-wing-left"></div>
+  <div class="bird-wing bird-wing-right"></div>
+  <div class="bird-tail"></div>
+</div>
 
-.bird-1 {
-  top: 30px;
-  left: -50px;
-  animation-duration: 25s;
-  animation-delay: 0s;
-}
+<div class="bird bird-4">
+  <div class="bird-body"></div>
+  <div class="bird-wing bird-wing-left"></div>
+  <div class="bird-wing bird-wing-right"></div>
+  <div class="bird-tail"></div>
+</div>
 
-.bird-2 {
-  top: 60px;
-  left: -80px;
-  animation-duration: 30s;
-  animation-delay: 3s;
-}
+<div class="bird bird-5">
+  <div class="bird-body"></div>
+  <div class="bird-wing bird-wing-left"></div>
+  <div class="bird-wing bird-wing-right"></div>
+  <div class="bird-tail"></div>
+</div>
 
-.bird-3 {
-  top: 90px;
-  left: -120px;
-  animation-duration: 28s;
-  animation-delay: 7s;
-}
 
-.bird-4 {
-  top: 45px;
-  left: -150px;
-  animation-duration: 32s;
-  animation-delay: 5s;
-}
-
-.bird-5 {
-  top: 75px;
-  left: -200px;
-  animation-duration: 35s;
-  animation-delay: 10s;
-}
-
-/* Bird body and wings */
-.bird-body {
-  position: absolute;
-  width: 7px;
-  height: 8px;
-  background: #333;
-  border-radius: 50%;
-  left: 7px;
-  top: 5px;
-}
-
-.bird-wing {
-  position: absolute;
-  width: 10px;
-  height: 3px;
-  background: #333;
-  border-radius: 50%;
-  top: 2px;
-}
-
-.bird-wing-left {
-  left: 2px;
-  transform-origin: right center;
-  animation: flapLeft 0.4s infinite alternate;
-}
-
-.bird-wing-right {
-  right: 2px;
-  transform-origin: left center;
-  animation: flapRight 0.4s infinite alternate;
-}
-
-.bird-tail {
-  position: absolute;
-  width: 0;
-  height: 0;
-  border-left: 6px solid transparent;
-  border-right: 6px solid transparent;
-  border-top: 8px solid #333;
-  top: 10px;
-  left: -4px;
-}
 
 /* Bird flapping animations */
 @keyframes flapLeft {
@@ -666,132 +609,101 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   }
 }
 
-/* === REALISTIC JET AIRPLANE === */
-
-.aeroplane-container {
+/* === ROCKET === */
+.rocket-container {
   position: absolute;
-  top: 80px;
+  top: 100px;
   width: 100%;
   height: 120px;
-  z-index: 4;
+  z-index: 5;
   pointer-events: none;
 }
 
-.aeroplane {
+.rocket {
   position: absolute;
-  right: -300px;     /* instead of left */
-  width: 260px;
-  height: 80px;
-  transform: scaleX(-1); /* flips the plane */
-  animation: planeFly 26s linear infinite;
+  left: -200px;
+  width: 200px;
+  height: 60px;
+  animation: rocketFly 18s linear infinite;
 }
 
-
-/* Fuselage */
-.plane-body {
+/* Body */
+.rocket-body {
   position: absolute;
-  width: 240px;
+  width: 160px;
   height: 40px;
-  background: linear-gradient(to bottom, #f5f5f5, #cfcfcf);
-  border-radius: 60px;
-  top: 20px;
+  background: linear-gradient(to bottom, #eee, #aaa);
+  border-radius: 20px;
   left: 20px;
-  box-shadow: inset 0 -2px 4px rgba(0,0,0,0.3);
+  top: 10px;
 }
 
-/* Sharp nose cone */
-.plane-nose {
+/* Nose cone (right side) */
+.rocket-nose {
   position: absolute;
   width: 0;
   height: 0;
   border-top: 20px solid transparent;
   border-bottom: 20px solid transparent;
-  border-right: 40px solid #e6e6e6;
-  left: -40px;
-  top: 0;
-}
-
-
-/* Vertical tail fin */
-.plane-tail {
-  position: absolute;
-  width: 12px;
-  height: 40px;
-  background: #aaa;
+  border-left: 40px solid red;
   right: 0;
-  top: -25px;
-  border-radius: 6px;
+  top: 10px;
 }
 
-/* Main wing */
-.plane-wing {
+/* Window */
+.rocket-window {
   position: absolute;
-  width: 90px;
-  height: 18px;
-  background: #b0b0b0;
-  top: 38px;
-  left: 80px;
-  transform: skewX(-25deg);
-  border-radius: 6px;
-}
-
-/* Rear wing */
-.plane-tail-wing {
-  position: absolute;
-  width: 50px;
-  height: 12px;
-  background: #aaa;
-  top: 30px;
-  right: 40px;
-  transform: skewX(-25deg);
-  border-radius: 4px;
-}
-
-/* Engine */
-.plane-engine {
-  position: absolute;
-  width: 22px;
-  height: 22px;
-  background: radial-gradient(circle, #333 40%, #666 60%);
-  border-radius: 50%;
-  top: 48px;
-  left: 110px;
-}
-
-/* Cockpit + windows */
-.plane-window {
-  position: absolute;
-  width: 7px;
-  height: 7px;
+  width: 14px;
+  height: 14px;
   background: #87ceeb;
+  border: 2px solid #333;
   border-radius: 50%;
-  top: 28px;
+  left: 60px;
+  top: 22px;
 }
 
-.w1 { left: 45px; }
-.w2 { left: 60px; }
-.w3 { left: 75px; }
-.w4 { left: 90px; }
-
-/* Shadow */
-.aeroplane-shadow {
+/* Fins */
+.rocket-fin {
   position: absolute;
-  width: 180px;
+  width: 20px;
   height: 12px;
-  background: rgba(0,0,0,0.25);
-  border-radius: 50%;
-  filter: blur(6px);
-  top: 110px;
-  left: -300px;
-  animation: planeFly 26s linear infinite;
+  background: red;
+  left: 30px;
 }
 
-@keyframes planeFly {
-  0%   { transform: translateX(0) translateY(0) rotate(-1deg) scaleX(-1); }
-  25%  { transform: translateX(-25vw) translateY(-8px) rotate(2deg) scaleX(-1); }
-  50%  { transform: translateX(-50vw) translateY(0) rotate(0deg) scaleX(-1); }
-  75%  { transform: translateX(-75vw) translateY(6px) rotate(-1deg) scaleX(-1); }
-  100% { transform: translateX(-120vw) translateY(0) scaleX(-1); }
+.fin-top {
+  top: 6px;
+  transform: skewX(-20deg);
+}
+
+.fin-bottom {
+  bottom: 6px;
+  transform: skewX(20deg);
+}
+
+/* Fire */
+.rocket-fire {
+  position: absolute;
+  width: 30px;
+  height: 16px;
+  background: radial-gradient(circle, yellow 30%, orange 60%, red 90%);
+  border-radius: 50%;
+  left: -25px;
+  top: 22px;
+  animation: flameFlicker 0.2s infinite alternate;
+}
+
+@keyframes flameFlicker {
+  from { transform: scale(1); opacity: 0.8; }
+  to   { transform: scale(1.3); opacity: 1; }
+}
+
+@keyframes rocketFly {
+  0%   { transform: translateX(0) translateY(0); }
+  25%  { transform: translateX(25vw) translateY(-10px); }
+  50%  { transform: translateX(50vw) translateY(0); }
+  75%  { transform: translateX(75vw) translateY(8px); }
+  100% { transform: translateX(120vw) translateY(0); }
 }
 
 
@@ -810,23 +722,16 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 
   <div class="sun"></div>
   
-<div class="aeroplane-container">
-  <div class="aeroplane">
-    <div class="plane-body">
-      <div class="plane-nose"></div>
-      <div class="plane-tail"></div>
-      <div class="plane-wing"></div>
-      <div class="plane-tail-wing"></div>
-      <div class="plane-engine"></div>
-
-      <div class="plane-window w1"></div>
-      <div class="plane-window w2"></div>
-      <div class="plane-window w3"></div>
-      <div class="plane-window w4"></div>
-    </div>
+<!-- ROCKET -->
+<div class="rocket-container">
+  <div class="rocket">
+    <div class="rocket-body"></div>
+    <div class="rocket-nose"></div>
+    <div class="rocket-window"></div>
+    <div class="rocket-fin fin-top"></div>
+    <div class="rocket-fin fin-bottom"></div>
+    <div class="rocket-fire"></div>
   </div>
-
-  <div class="aeroplane-shadow"></div>
 </div>
 
   
