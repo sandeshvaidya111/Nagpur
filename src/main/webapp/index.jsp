@@ -624,7 +624,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   left: -200px;
   width: 200px;
   height: 60px;
-  animation: rocketFly 5s linear infinite;
+  animation: rocketFly 2s linear infinite;
 }
 
 /* Body */
