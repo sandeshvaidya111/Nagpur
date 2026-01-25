@@ -682,7 +682,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   left: -300px;
   width: 260px;
   height: 80px;
-  animation: planeFly 26s linear infinite;
+  animation: planeFly 10s linear infinite;
 }
 
 /* Fuselage */
@@ -703,7 +703,7 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   width: 40px;
   height: 40px;
   background: #e6e6e6;
-  border-radius: 50% 0 0 50%;
+  border-radius: 90% 0 0 30%;
   left: -30px;
 }
 
