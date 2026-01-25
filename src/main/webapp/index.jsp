@@ -679,11 +679,13 @@ body { margin:0; overflow:hidden; font-family:Arial; }
 
 .aeroplane {
   position: absolute;
-  left: -300px;
+  right: -300px;     /* instead of left */
   width: 260px;
   height: 80px;
-  animation: planeFly 10s linear infinite;
+  transform: scaleX(-1); /* flips the plane */
+  animation: planeFly 26s linear infinite;
 }
+
 
 /* Fuselage */
 .plane-body {
@@ -697,15 +699,18 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   box-shadow: inset 0 -2px 4px rgba(0,0,0,0.3);
 }
 
-/* Nose cone */
+/* Sharp nose cone */
 .plane-nose {
   position: absolute;
-  width: 40px;
-  height: 40px;
-  background: #e6e6e6;
-  border-radius: 90% 0 0 30%;
-  left: -30px;
+  width: 0;
+  height: 0;
+  border-top: 20px solid transparent;
+  border-bottom: 20px solid transparent;
+  border-right: 40px solid #e6e6e6;
+  left: -40px;
+  top: 0;
 }
+
 
 /* Vertical tail fin */
 .plane-tail {
@@ -781,13 +786,12 @@ body { margin:0; overflow:hidden; font-family:Arial; }
   animation: planeFly 26s linear infinite;
 }
 
-/* Flight path */
 @keyframes planeFly {
-  0%   { transform: translateX(0) translateY(0) rotate(1deg); }
-  25%  { transform: translateX(25vw) translateY(-8px) rotate(-2deg); }
-  50%  { transform: translateX(50vw) translateY(0) rotate(0deg); }
-  75%  { transform: translateX(75vw) translateY(6px) rotate(1deg); }
-  100% { transform: translateX(120vw) translateY(0); }
+  0%   { transform: translateX(0) translateY(0) rotate(-1deg) scaleX(-1); }
+  25%  { transform: translateX(-25vw) translateY(-8px) rotate(2deg) scaleX(-1); }
+  50%  { transform: translateX(-50vw) translateY(0) rotate(0deg) scaleX(-1); }
+  75%  { transform: translateX(-75vw) translateY(6px) rotate(-1deg) scaleX(-1); }
+  100% { transform: translateX(-120vw) translateY(0) scaleX(-1); }
 }
 
 
